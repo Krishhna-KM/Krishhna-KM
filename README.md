@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1d4ed8&height=220&section=header&text=Krishna%20Malviya&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%7C%20Machine%20Learning%20%7C%20Blockchain&descAlignY=55&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1d4ed8&height=220&section=header&text=Krishhna%20Malviya&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%7C%20Machine%20Learning%20%7C%20Blockchain&descAlignY=55&descSize=17" width="100%"/>
 
 ### AI/ML Engineer | Generative AI | Blockchain & Backend Developer
 
